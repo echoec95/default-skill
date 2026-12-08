@@ -1,0 +1,10 @@
+# Obsidian 每台電腦各自的介面狀態，不同步
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# 系統暫存檔
+.DS_Store
+Thumbs.db
+desktop.ini
